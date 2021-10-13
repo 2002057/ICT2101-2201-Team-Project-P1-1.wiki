@@ -24,7 +24,7 @@
 
 # How Can We Improve It
 
-Team Management, Distribution, Dynamic:
+## Team Management, Distribution, Dynamic:
 
 Assign individually, better for individual ownership of tasks rather than working in pairs.
 
