@@ -1,16 +1,26 @@
 What Went Well
 
 -Division of workload, allowed our team to work in parallel
+
 -We managed to complete M1
+
 -Good Team Communication
 
+
 What Can be Improved
+
 -Team Management & Task Distribution
+
 -Team Communication
+
 -Team Dynamic
+
 -Communication with Client
+
 -Task Discovery
+
 -Review User Requirements with Client
+
 
 How Can We Improve It
 
