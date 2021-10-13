@@ -1,4 +1,5 @@
 What Went Well
+
 -Division of workload, allowed our team to work in parallel
 -We managed to complete M1
 -Good Team Communication
