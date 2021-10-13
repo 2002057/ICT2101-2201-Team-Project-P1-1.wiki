@@ -7,7 +7,7 @@
 -Good Team Communication
 
 
-What Can be Improved
+# What Can be Improved
 
 -Team Management & Task Distribution
 
@@ -22,7 +22,7 @@ What Can be Improved
 -Review User Requirements with Client
 
 
-How Can We Improve It
+# How Can We Improve It
 
 Team Management, Distribution, Dynamic:
 Assign individually, better for individual ownership of tasks rather than working in pairs.
